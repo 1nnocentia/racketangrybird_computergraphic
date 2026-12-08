@@ -14,7 +14,7 @@ let gravity = 1;
 let ballSpeedVert = 0;
 
 let airfriction = 0.001; // gesekan yang terjadi di udara
-let friction = 0.01; // gesekan yang terjadi di permukaan
+let friction = 0.1; // gesekan yang terjadi di permukaan
 
 let racketColor; // atur warna raket
 let racketWidth = 100; // atur lebar raket
